@@ -1,0 +1,75 @@
+.logo{
+    width: 150px !important;
+    height: 50PX;
+}
+.navbar {
+    background-color: #f8f9fa;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+/* .nav-link{
+    color: white !important;
+} */
+.nav-item{
+    z-index: 20;
+}
+.hero-section{
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+}
+.employers{
+    padding: 100px;;
+}
+.who-are-we{
+    padding: 100px;
+    display: flex;
+}
+.who-are-we img{
+    width: 500px;
+    height: 400px;
+}
+.who-are-we text{
+    justify-content: left;
+}
+.learn{
+    justify-content: right;
+}
+.whyus{
+    padding: 50px;
+    background-image: url('images/whyus.jpg');
+    color: white;
+}
+.whybtn{
+    padding: 90px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.innerftr1 img{
+    width: 150px;
+    height: 50px;
+}
+
+.innerftr img{
+    width: 150px;
+    height: 50px;
+}
+.readytowork{
+    display: flex;
+   gap: 50px; 
+
+}
+.innerftr{
+    padding: 90px;
+    display: flex;
+    justify-content: space-between;
+}
+footer{
+    background-image: url('images/footer.jpg');
+    color: white;
+}
