@@ -39,7 +39,7 @@
     justify-content: right;
 }
 .whyus{
-    padding: 50px;
+    padding: 100px;
     background-image: url('images/whyus.jpg');
     color: white;
 }
@@ -72,4 +72,34 @@
 footer{
     background-image: url('images/footer.jpg');
     color: white;
+}
+.breadcramb{
+    background-image: url('images/bread.jpg');
+    object-fit: contain;
+    height: 225px;
+    display: flex;
+    ;justify-content: center;
+    align-items: center
+}
+.about-nexa{
+    padding: 100px;
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+}
+.abt-img img{
+    width: 500px;
+    height: 300px;
+}   
+.for-enj{
+    display: flex;
+    justify-content: center;
+    gap: 120px;
+    padding: 100px;
+}
+.mission-vision-value{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding: 100px;
 }
