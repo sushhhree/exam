@@ -103,3 +103,99 @@ footer{
     gap: 50px;
     padding: 100px;
 }
+.breadcramb2 img{
+    width: 100%;
+    height: 450px;
+}
+.card{
+    background: linear-gradient(145deg, #5d50c6, #7845d0);
+    border-radius: 20px !important;
+    padding: 20px;
+    color: white !important;
+}
+.cardrow1{
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    padding: 50px;
+}
+.cardrow2{
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    padding: 50px;
+}
+.cardrow3{
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    padding: 50px;
+}
+.cardrow4{
+     display: flex;
+    gap: 50px;
+    justify-content: center;
+    padding: 50px;
+}
+
+@media screen and (max-width:768px){
+    body{
+        overflow-x: hidden;
+    }
+    .card{
+        width: 250px;
+        flex-direction: column;
+        align-content: center;
+        justify-content: center;
+    }
+    .who-are-we{
+        flex-direction: column;
+        justify-content: center
+    }
+    .who-are-we .image-container img{
+        display: none;
+    }
+.whorv{
+    width: 250px;
+}
+.readytowork{
+    flex-direction: column;
+}
+.innerftr{
+    flex-direction: column;
+}
+.about-nexa{
+    flex-direction: column;    
+}
+.about-nexa img{
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+}
+.button{
+    align-items: center;
+}
+.abt-cnt{
+align-content: center;
+/* width: 260px; */
+}
+.for-enj{
+    flex-direction: column;
+}
+.mission-vision-value{
+    flex-direction: column;
+}
+.cardrow1{
+    flex-direction: column;
+}
+.cardrow2{
+    flex-direction: column;
+}
+.cardrow3{
+    flex-direction: column;
+}
+.cardrow4{
+    flex-direction: column;
+}
+
+}
